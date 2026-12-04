@@ -4,19 +4,20 @@
 > 🔄 Live trending GitHub repositories (refresh weekly or daily):
 
 <!-- TRENDING-START -->
-**Updated:** 2026-12-03 12:05 IST
+**Updated:** 2026-12-04 19:59 IST
 
-1. **[elementalsouls /Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-2. **[obra /superpowers](https://github.com/obra/superpowers)** — An agentic skills framework & software development methodology that works.
-3. **[HKUDS /CLI-Anything](https://github.com/HKUDS/CLI-Anything)** — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/
-4. **[jingyaogong /minimind](https://github.com/jingyaogong/minimind)** — 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-5. **[cursor /plugins](https://github.com/cursor/plugins)** — Cursor plugin specification and official plugins
-6. **[firecrawl /firecrawl](https://github.com/firecrawl/firecrawl)** — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
-7. **[nginx /nginx](https://github.com/nginx/nginx)** — The official NGINX Open Source repository.
-8. **[openvinotoolkit /openvino](https://github.com/openvinotoolkit/openvino)** — OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
-9. **[cathrynlavery /diagram-design](https://github.com/cathrynlavery/diagram-design)** — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
-10. **[mvanhorn /last30days-skill](https://github.com/mvanhorn/last30days-skill)** — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+1. **[mattpocock /skills](https://github.com/mattpocock/skills)** — Skills for Real Engineers. Straight from my .agents directory.
+2. **[bitcoin /bitcoin](https://github.com/bitcoin/bitcoin)** — Bitcoin Core integration/staging tree
+3. **[thesysdev /openui](https://github.com/thesysdev/openui)** — The Open Standard for Generative UI
+4. **[andrewyng /openworker](https://github.com/andrewyng/openworker)** — No description provided
+5. **[Universidade-Livre /ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao)** — 🎓 Um caminho para a educação autodidata em Ciência da Computação!
+6. **[ravindu644 /Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS)** — A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty
+7. **[Infisical /infisical](https://github.com/Infisical/infisical)** — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+8. **[cursor /plugins](https://github.com/cursor/plugins)** — Cursor plugin specification and official plugins
+9. **[ChromeDevTools /chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — Chrome DevTools for coding agents
+10. **[TauricResearch /TradingAgents](https://github.com/TauricResearch/TradingAgents)** — TradingAgents: Towards Agentic Finance Research
 <!-- TRENDING-END -->
+
 
 
 
