@@ -4,19 +4,20 @@
 > 🔄 Live trending GitHub repositories (refresh weekly or daily):
 
 <!-- TRENDING-START -->
-**Updated:** 2026-12-04 19:59 IST
+**Updated:** 2026-12-05 20:50 IST
 
-1. **[mattpocock /skills](https://github.com/mattpocock/skills)** — Skills for Real Engineers. Straight from my .agents directory.
-2. **[bitcoin /bitcoin](https://github.com/bitcoin/bitcoin)** — Bitcoin Core integration/staging tree
-3. **[thesysdev /openui](https://github.com/thesysdev/openui)** — The Open Standard for Generative UI
-4. **[andrewyng /openworker](https://github.com/andrewyng/openworker)** — No description provided
-5. **[Universidade-Livre /ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao)** — 🎓 Um caminho para a educação autodidata em Ciência da Computação!
-6. **[ravindu644 /Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS)** — A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty
-7. **[Infisical /infisical](https://github.com/Infisical/infisical)** — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+1. **[Infisical /infisical](https://github.com/Infisical/infisical)** — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+2. **[jundot /omlx](https://github.com/jundot/omlx)** — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+3. **[unslothai /unsloth](https://github.com/unslothai/unsloth)** — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+4. **[mattpocock /skills](https://github.com/mattpocock/skills)** — Skills for Real Engineers. Straight from my .agents directory.
+5. **[bitcoin /bitcoin](https://github.com/bitcoin/bitcoin)** — Bitcoin Core integration/staging tree
+6. **[Niko1221 /Strata](https://github.com/Niko1221/Strata)** — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+7. **[ggml-org /llama.cpp](https://github.com/ggml-org/llama.cpp)** — LLM inference in C/C++
 8. **[cursor /plugins](https://github.com/cursor/plugins)** — Cursor plugin specification and official plugins
-9. **[ChromeDevTools /chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — Chrome DevTools for coding agents
-10. **[TauricResearch /TradingAgents](https://github.com/TauricResearch/TradingAgents)** — TradingAgents: Towards Agentic Finance Research
+9. **[thesysdev /openui](https://github.com/thesysdev/openui)** — The Open Standard for Generative UI
+10. **[Alishahryar1 /free-claude-code](https://github.com/Alishahryar1/free-claude-code)** — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
 <!-- TRENDING-END -->
+
 
 
 
