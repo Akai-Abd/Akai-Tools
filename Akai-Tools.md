@@ -4,19 +4,20 @@
 > 🔄 Live trending GitHub repositories (refresh weekly or daily):
 
 <!-- TRENDING-START -->
-**Updated:** 2026-12-08 00:16 IST
+**Updated:** 2026-12-08 23:21 IST
 
-1. **[RinDig /icm-architect](https://github.com/RinDig/icm-architect)** — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
-2. **[Niko1221 /Strata](https://github.com/Niko1221/Strata)** — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
-3. **[bitcoin /bitcoin](https://github.com/bitcoin/bitcoin)** — Bitcoin Core integration/staging tree
-4. **[thesysdev /openui](https://github.com/thesysdev/openui)** — The Open Standard for Generative UI
-5. **[Infisical /infisical](https://github.com/Infisical/infisical)** — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
-6. **[jesdga95 /basalt](https://github.com/jesdga95/basalt)** — Local inference engine optimized for NVIDIA Blackwell
-7. **[magnitudedev /magnitude](https://github.com/magnitudedev/magnitude)** — Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
-8. **[unslothai /unsloth](https://github.com/unslothai/unsloth)** — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
-9. **[jundot /omlx](https://github.com/jundot/omlx)** — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
-10. **[lukasz-madon /awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job)** — A curated list of awesome remote jobs and resources. Inspired byhttps://github.com/vinta/awesome-python
+1. **[ChromeDevTools /chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — Chrome DevTools for coding agents
+2. **[helm /helm](https://github.com/helm/helm)** — The Kubernetes Package Manager
+3. **[RinDig /icm-architect](https://github.com/RinDig/icm-architect)** — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+4. **[ruvnet /ruflo](https://github.com/ruvnet/ruflo)** — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
+5. **[prettier /prettier](https://github.com/prettier/prettier)** — Prettier is an opinionated code formatter.
+6. **[fluxcd /flux2](https://github.com/fluxcd/flux2)** — Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
+7. **[rohitg00 /ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** — Learn AI Engineering! Learn it. Build it. Ship it for others.
+8. **[thesysdev /openui](https://github.com/thesysdev/openui)** — The Open Standard for Generative UI
+9. **[elastic /elasticsearch](https://github.com/elastic/elasticsearch)** — Free and Open Source, Distributed, RESTful Search Engine
+10. **[nodejs /node](https://github.com/nodejs/node)** — Node.js JavaScript runtime ✨🐢🚀✨
 <!-- TRENDING-END -->
+
 
 
 
