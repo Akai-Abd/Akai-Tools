@@ -4,19 +4,20 @@
 > 🔄 Live trending GitHub repositories (refresh weekly or daily):
 
 <!-- TRENDING-START -->
-**Updated:** 2026-12-08 23:21 IST
+**Updated:** 2026-12-10 01:42 IST
 
-1. **[ChromeDevTools /chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — Chrome DevTools for coding agents
-2. **[helm /helm](https://github.com/helm/helm)** — The Kubernetes Package Manager
-3. **[RinDig /icm-architect](https://github.com/RinDig/icm-architect)** — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
-4. **[ruvnet /ruflo](https://github.com/ruvnet/ruflo)** — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
-5. **[prettier /prettier](https://github.com/prettier/prettier)** — Prettier is an opinionated code formatter.
-6. **[fluxcd /flux2](https://github.com/fluxcd/flux2)** — Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
-7. **[rohitg00 /ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** — Learn AI Engineering! Learn it. Build it. Ship it for others.
-8. **[thesysdev /openui](https://github.com/thesysdev/openui)** — The Open Standard for Generative UI
-9. **[elastic /elasticsearch](https://github.com/elastic/elasticsearch)** — Free and Open Source, Distributed, RESTful Search Engine
-10. **[nodejs /node](https://github.com/nodejs/node)** — Node.js JavaScript runtime ✨🐢🚀✨
+1. **[magnitudedev /magnitude](https://github.com/magnitudedev/magnitude)** — Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+2. **[BitterSecurity /Decepticon](https://github.com/BitterSecurity/Decepticon)** — Autonomous Hacking Agent for Red Team
+3. **[unslothai /unsloth](https://github.com/unslothai/unsloth)** — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+4. **[hindsightai /hindsight](https://github.com/hindsightai/hindsight)** — Hindsight: Agent Memory That Learns
+5. **[ruvnet /ruflo](https://github.com/ruvnet/ruflo)** — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
+6. **[mksglu /context-mode](https://github.com/mksglu/context-mode)** — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+7. **[PurpleDoubleD /locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)** — The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
+8. **[langbot-app /LangBot](https://github.com/langbot-app/LangBot)** — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow
+9. **[ethanplusai /sellbird](https://github.com/ethanplusai/sellbird)** — Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+10. **[rancher /rancher](https://github.com/rancher/rancher)** — Complete container management platform
 <!-- TRENDING-END -->
+
 
 
 
