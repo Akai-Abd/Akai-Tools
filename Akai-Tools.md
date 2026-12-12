@@ -4,19 +4,20 @@
 > 🔄 Live trending GitHub repositories (refresh weekly or daily):
 
 <!-- TRENDING-START -->
-**Updated:** 2026-12-12 04:30 IST
+**Updated:** 2026-12-13 03:16 IST
 
 1. **[mksglu /context-mode](https://github.com/mksglu/context-mode)** — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-2. **[cloudflare /security-audit-skill](https://github.com/cloudflare/security-audit-skill)** — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
-3. **[langbot-app /LangBot](https://github.com/langbot-app/LangBot)** — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-4. **[koala73 /worldmonitor](https://github.com/koala73/worldmonitor)** — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
-5. **[KKKKhazix /khazix-skills](https://github.com/KKKKhazix/khazix-skills)** — 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
-6. **[hindsightai /hindsight](https://github.com/hindsightai/hindsight)** — Hindsight: Agent Memory That Learns
-7. **[forcedotcom /sf-skills](https://github.com/forcedotcom/sf-skills)** — Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
-8. **[MiniMax-AI /minimax-code](https://github.com/MiniMax-AI/minimax-code)** — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
-9. **[MervinPraison /PraisonAI](https://github.com/MervinPraison/PraisonAI)** — Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
+2. **[zed-industries /gpui](https://github.com/zed-industries/gpui)** — A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+3. **[langbot-app /LangBot](https://github.com/langbot-app/LangBot)** — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+4. **[BaaRai /ARTEX](https://github.com/BaaRai/ARTEX)** — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+5. **[PathOfBuildingCommunity /PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)** — No description provided
+6. **[cloudflare /security-audit-skill](https://github.com/cloudflare/security-audit-skill)** — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+7. **[koala73 /worldmonitor](https://github.com/koala73/worldmonitor)** — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+8. **[CopilotKit /OpenBot](https://github.com/CopilotKit/OpenBot)** — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
+9. **[NousResearch /hermes-agent](https://github.com/NousResearch/hermes-agent)** — The agent that grows with you
 10. **[DietrichGebert /ponytail](https://github.com/DietrichGebert/ponytail)** — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 <!-- TRENDING-END -->
+
 
 
 
