@@ -4,19 +4,20 @@
 > 🔄 Live trending GitHub repositories (refresh weekly or daily):
 
 <!-- TRENDING-START -->
-**Updated:** 2026-12-15 06:26 IST
+**Updated:** 2026-12-16 07:30 IST
 
-1. **[heygen-com /hyperframes](https://github.com/heygen-com/hyperframes)** — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-2. **[mksglu /context-mode](https://github.com/mksglu/context-mode)** — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-3. **[abhinavxd /libredesk](https://github.com/abhinavxd/libredesk)** — Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
+1. **[BitterSecurity /Decepticon](https://github.com/BitterSecurity/Decepticon)** — Autonomous Hacking Agent for Red Team
+2. **[heygen-com /hyperframes](https://github.com/heygen-com/hyperframes)** — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+3. **[NousResearch /hermes-agent](https://github.com/NousResearch/hermes-agent)** — The agent that grows with you
 4. **[horizon-rust /horizon](https://github.com/horizon-rust/horizon)** — Minecraft 26.3 rewritten in Rust.
-5. **[openai /skills](https://github.com/openai/skills)** — Skills Catalog for Codex
-6. **[Alishahryar1 /free-claude-code](https://github.com/Alishahryar1/free-claude-code)** — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
-7. **[twobirdsfly /Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)** — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
-8. **[AlexsJones /llmfit](https://github.com/AlexsJones/llmfit)** — Hundreds of models & providers. One command to find what runs on your hardware.
-9. **[KeygraphHQ /shannon](https://github.com/KeygraphHQ/shannon)** — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
-10. **[NousResearch /hermes-agent](https://github.com/NousResearch/hermes-agent)** — The agent that grows with you
+5. **[twobirdsfly /Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)** — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+6. **[obra /superpowers](https://github.com/obra/superpowers)** — An agentic skills framework & software development methodology that works.
+7. **[mksglu /context-mode](https://github.com/mksglu/context-mode)** — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+8. **[shiyu-coder /Kronos](https://github.com/shiyu-coder/Kronos)** — Kronos: A Foundation Model for the Language of Financial Markets
+9. **[mattpocock /skills](https://github.com/mattpocock/skills)** — Skills for Real Engineers. Straight from my .agents directory.
+10. **[danieldaeschle /rusty-teams](https://github.com/danieldaeschle/rusty-teams)** — A fast, native Microsoft Teams chat client.
 <!-- TRENDING-END -->
+
 
 
 
