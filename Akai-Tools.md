@@ -4,19 +4,20 @@
 > 🔄 Live trending GitHub repositories (refresh weekly or daily):
 
 <!-- TRENDING-START -->
-**Updated:** 2026-12-16 22:20 IST
+**Updated:** 2026-12-17 18:07 IST
 
 1. **[openai /plugins](https://github.com/openai/plugins)** — OpenAI Plugins
-2. **[danieldaeschle /rusty-teams](https://github.com/danieldaeschle/rusty-teams)** — A fast, native Microsoft Teams chat client.
-3. **[heygen-com /hyperframes](https://github.com/heygen-com/hyperframes)** — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-4. **[shanraisshan /claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** — from vibe coding to agentic engineering - practice makes claude perfect
-5. **[mattpocock /skills](https://github.com/mattpocock/skills)** — Skills for Real Engineers. Straight from my .agents directory.
-6. **[BitterSecurity /Decepticon](https://github.com/BitterSecurity/Decepticon)** — Autonomous Hacking Agent for Red Team
-7. **[Zaneris /passenger](https://github.com/Zaneris/passenger)** — An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
-8. **[horizon-rust /horizon](https://github.com/horizon-rust/horizon)** — Minecraft 26.3 rewritten in Rust.
-9. **[jamwithai /production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)** — No description provided
-10. **[vllm-project /vllm-ascend](https://github.com/vllm-project/vllm-ascend)** — Community maintained hardware plugin for vLLM on Huawei Ascend
+2. **[mattpocock /skills](https://github.com/mattpocock/skills)** — Skills for Real Engineers. Straight from my .agents directory.
+3. **[shanraisshan /claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** — from vibe coding to agentic engineering - practice makes claude perfect
+4. **[google-gemini /gemini-skills](https://github.com/google-gemini/gemini-skills)** — Skills for the Gemini API, SDK and model/agent interactions
+5. **[danieldaeschle /rusty-teams](https://github.com/danieldaeschle/rusty-teams)** — A fast, native Microsoft Teams chat client.
+6. **[gofiber /fiber](https://github.com/gofiber/fiber)** — ⚡️ Express inspired web framework written in Go
+7. **[commaai /openpilot](https://github.com/commaai/openpilot)** — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+8. **[aquasecurity /trivy](https://github.com/aquasecurity/trivy)** — Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
+9. **[Zaneris /passenger](https://github.com/Zaneris/passenger)** — An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+10. **[BitterSecurity /Decepticon](https://github.com/BitterSecurity/Decepticon)** — Autonomous Hacking Agent for Red Team
 <!-- TRENDING-END -->
+
 
 
 
