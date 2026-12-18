@@ -4,19 +4,20 @@
 > 🔄 Live trending GitHub repositories (refresh weekly or daily):
 
 <!-- TRENDING-START -->
-**Updated:** 2026-12-17 18:07 IST
+**Updated:** 2026-12-18 17:42 IST
 
-1. **[openai /plugins](https://github.com/openai/plugins)** — OpenAI Plugins
-2. **[mattpocock /skills](https://github.com/mattpocock/skills)** — Skills for Real Engineers. Straight from my .agents directory.
-3. **[shanraisshan /claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** — from vibe coding to agentic engineering - practice makes claude perfect
-4. **[google-gemini /gemini-skills](https://github.com/google-gemini/gemini-skills)** — Skills for the Gemini API, SDK and model/agent interactions
-5. **[danieldaeschle /rusty-teams](https://github.com/danieldaeschle/rusty-teams)** — A fast, native Microsoft Teams chat client.
-6. **[gofiber /fiber](https://github.com/gofiber/fiber)** — ⚡️ Express inspired web framework written in Go
-7. **[commaai /openpilot](https://github.com/commaai/openpilot)** — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
-8. **[aquasecurity /trivy](https://github.com/aquasecurity/trivy)** — Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
-9. **[Zaneris /passenger](https://github.com/Zaneris/passenger)** — An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
-10. **[BitterSecurity /Decepticon](https://github.com/BitterSecurity/Decepticon)** — Autonomous Hacking Agent for Red Team
+1. **[mattpocock /skills](https://github.com/mattpocock/skills)** — Skills for Real Engineers. Straight from my .agents directory.
+2. **[Leonxlnx /cinetic](https://github.com/Leonxlnx/cinetic)** — Cinematic launch films and motion design from code, directed by your coding agent.
+3. **[openai /plugins](https://github.com/openai/plugins)** — OpenAI Plugins
+4. **[php /php-src](https://github.com/php/php-src)** — The PHP Interpreter
+5. **[google-gemini /gemini-skills](https://github.com/google-gemini/gemini-skills)** — Skills for the Gemini API, SDK and model/agent interactions
+6. **[commaai /openpilot](https://github.com/commaai/openpilot)** — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+7. **[shanraisshan /claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** — from vibe coding to agentic engineering - practice makes claude perfect
+8. **[obra /superpowers](https://github.com/obra/superpowers)** — An agentic skills framework & software development methodology that works.
+9. **[unitycatalog /unitycatalog](https://github.com/unitycatalog/unitycatalog)** — Open, Multi-modal Catalog for Data & AI
+10. **[fastrepl /anarlog](https://github.com/fastrepl/anarlog)** — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 <!-- TRENDING-END -->
+
 
 
 
