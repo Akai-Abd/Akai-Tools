@@ -4,19 +4,20 @@
 > 🔄 Live trending GitHub repositories (refresh weekly or daily):
 
 <!-- TRENDING-START -->
-**Updated:** 2026-12-18 17:42 IST
+**Updated:** 2026-12-19 17:09 IST
 
-1. **[mattpocock /skills](https://github.com/mattpocock/skills)** — Skills for Real Engineers. Straight from my .agents directory.
+1. **[google /GNM](https://github.com/google/GNM)** — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 2. **[Leonxlnx /cinetic](https://github.com/Leonxlnx/cinetic)** — Cinematic launch films and motion design from code, directed by your coding agent.
-3. **[openai /plugins](https://github.com/openai/plugins)** — OpenAI Plugins
-4. **[php /php-src](https://github.com/php/php-src)** — The PHP Interpreter
-5. **[google-gemini /gemini-skills](https://github.com/google-gemini/gemini-skills)** — Skills for the Gemini API, SDK and model/agent interactions
+3. **[sickn33 /agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+4. **[HiveForensics-AI /knolo-core](https://github.com/HiveForensics-AI/knolo-core)** — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+5. **[mattpocock /skills](https://github.com/mattpocock/skills)** — Skills for Real Engineers. Straight from my .agents directory.
 6. **[commaai /openpilot](https://github.com/commaai/openpilot)** — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
-7. **[shanraisshan /claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** — from vibe coding to agentic engineering - practice makes claude perfect
-8. **[obra /superpowers](https://github.com/obra/superpowers)** — An agentic skills framework & software development methodology that works.
-9. **[unitycatalog /unitycatalog](https://github.com/unitycatalog/unitycatalog)** — Open, Multi-modal Catalog for Data & AI
-10. **[fastrepl /anarlog](https://github.com/fastrepl/anarlog)** — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+7. **[fastrepl /anarlog](https://github.com/fastrepl/anarlog)** — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+8. **[NVIDIA /physicsnemo](https://github.com/NVIDIA/physicsnemo)** — PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
+9. **[antirez /ds4](https://github.com/antirez/ds4)** — DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
+10. **[0x4m4 /hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** — HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
 <!-- TRENDING-END -->
+
 
 
 
