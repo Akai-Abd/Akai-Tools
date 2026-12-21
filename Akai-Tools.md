@@ -4,19 +4,20 @@
 > 🔄 Live trending GitHub repositories (refresh weekly or daily):
 
 <!-- TRENDING-START -->
-**Updated:** 2026-12-20 17:17 IST
+**Updated:** 2026-12-21 20:04 IST
 
-1. **[google /GNM](https://github.com/google/GNM)** — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+1. **[sickn33 /agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 2. **[Leonxlnx /cinetic](https://github.com/Leonxlnx/cinetic)** — Cinematic launch films and motion design from code, directed by your coding agent.
-3. **[sickn33 /agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-4. **[HiveForensics-AI /knolo-core](https://github.com/HiveForensics-AI/knolo-core)** — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
-5. **[mattpocock /skills](https://github.com/mattpocock/skills)** — Skills for Real Engineers. Straight from my .agents directory.
-6. **[commaai /openpilot](https://github.com/commaai/openpilot)** — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
-7. **[fastrepl /anarlog](https://github.com/fastrepl/anarlog)** — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-8. **[NVIDIA /physicsnemo](https://github.com/NVIDIA/physicsnemo)** — PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
-9. **[antirez /ds4](https://github.com/antirez/ds4)** — DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
-10. **[0x4m4 /hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** — HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+3. **[google /GNM](https://github.com/google/GNM)** — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+4. **[openhackai /OpenHack](https://github.com/openhackai/OpenHack)** — The #1 Open Source Pentest Harness
+5. **[debpalash /VoiceStudio](https://github.com/debpalash/VoiceStudio)** — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+6. **[fastrepl /anarlog](https://github.com/fastrepl/anarlog)** — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+7. **[HKUDS /Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** — "Vibe-Trading: Your Personal Trading Agent"
+8. **[NVIDIA /garak](https://github.com/NVIDIA/garak)** — the LLM vulnerability scanner
+9. **[scenario-labs /skills](https://github.com/scenario-labs/skills)** — Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
+10. **[affaan-m /ECC](https://github.com/affaan-m/ECC)** — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 <!-- TRENDING-END -->
+
 
 
 
