@@ -4,19 +4,20 @@
 > 🔄 Live trending GitHub repositories (refresh weekly or daily):
 
 <!-- TRENDING-START -->
-**Updated:** 2026-12-21 20:04 IST
+**Updated:** 2026-12-22 19:10 IST
 
-1. **[sickn33 /agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-2. **[Leonxlnx /cinetic](https://github.com/Leonxlnx/cinetic)** — Cinematic launch films and motion design from code, directed by your coding agent.
-3. **[google /GNM](https://github.com/google/GNM)** — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
-4. **[openhackai /OpenHack](https://github.com/openhackai/OpenHack)** — The #1 Open Source Pentest Harness
-5. **[debpalash /VoiceStudio](https://github.com/debpalash/VoiceStudio)** — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
-6. **[fastrepl /anarlog](https://github.com/fastrepl/anarlog)** — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+1. **[NVIDIA /NOCA](https://github.com/NVIDIA/NOCA)** — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+2. **[google /GNM](https://github.com/google/GNM)** — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+3. **[deepseek-ai /3FS](https://github.com/deepseek-ai/3FS)** — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+4. **[kalil0321 /reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+5. **[google /skills](https://github.com/google/skills)** — Agent Skills for Google products and technologies
+6. **[sickn33 /agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 7. **[HKUDS /Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** — "Vibe-Trading: Your Personal Trading Agent"
 8. **[NVIDIA /garak](https://github.com/NVIDIA/garak)** — the LLM vulnerability scanner
-9. **[scenario-labs /skills](https://github.com/scenario-labs/skills)** — Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
-10. **[affaan-m /ECC](https://github.com/affaan-m/ECC)** — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+9. **[google-research /harness2](https://github.com/google-research/harness2)** — No description provided
+10. **[alibaba /open-code-review](https://github.com/alibaba/open-code-review)** — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
 <!-- TRENDING-END -->
+
 
 
 
