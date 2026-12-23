@@ -4,19 +4,20 @@
 > 🔄 Live trending GitHub repositories (refresh weekly or daily):
 
 <!-- TRENDING-START -->
-**Updated:** 2026-12-22 19:10 IST
+**Updated:** 2026-12-23 18:49 IST
 
 1. **[NVIDIA /NOCA](https://github.com/NVIDIA/NOCA)** — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
 2. **[google /GNM](https://github.com/google/GNM)** — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 3. **[deepseek-ai /3FS](https://github.com/deepseek-ai/3FS)** — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
-4. **[kalil0321 /reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-5. **[google /skills](https://github.com/google/skills)** — Agent Skills for Google products and technologies
-6. **[sickn33 /agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-7. **[HKUDS /Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** — "Vibe-Trading: Your Personal Trading Agent"
-8. **[NVIDIA /garak](https://github.com/NVIDIA/garak)** — the LLM vulnerability scanner
-9. **[google-research /harness2](https://github.com/google-research/harness2)** — No description provided
-10. **[alibaba /open-code-review](https://github.com/alibaba/open-code-review)** — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+4. **[google /skills](https://github.com/google/skills)** — Agent Skills for Google products and technologies
+5. **[sickn33 /agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+6. **[HKUDS /Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** — "Vibe-Trading: Your Personal Trading Agent"
+7. **[NVIDIA /garak](https://github.com/NVIDIA/garak)** — the LLM vulnerability scanner
+8. **[google-research /harness2](https://github.com/google-research/harness2)** — No description provided
+9. **[alibaba /open-code-review](https://github.com/alibaba/open-code-review)** — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+10. **[openhackai /OpenHack](https://github.com/openhackai/OpenHack)** — The #1 Open Source Pentest Harness
 <!-- TRENDING-END -->
+
 
 
 
