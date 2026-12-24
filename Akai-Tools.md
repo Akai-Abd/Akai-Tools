@@ -4,19 +4,20 @@
 > 🔄 Live trending GitHub repositories (refresh weekly or daily):
 
 <!-- TRENDING-START -->
-**Updated:** 2026-12-23 18:49 IST
+**Updated:** 2026-12-24 18:58 IST
 
-1. **[NVIDIA /NOCA](https://github.com/NVIDIA/NOCA)** — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
-2. **[google /GNM](https://github.com/google/GNM)** — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
-3. **[deepseek-ai /3FS](https://github.com/deepseek-ai/3FS)** — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
-4. **[google /skills](https://github.com/google/skills)** — Agent Skills for Google products and technologies
-5. **[sickn33 /agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-6. **[HKUDS /Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** — "Vibe-Trading: Your Personal Trading Agent"
-7. **[NVIDIA /garak](https://github.com/NVIDIA/garak)** — the LLM vulnerability scanner
-8. **[google-research /harness2](https://github.com/google-research/harness2)** — No description provided
-9. **[alibaba /open-code-review](https://github.com/alibaba/open-code-review)** — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-10. **[openhackai /OpenHack](https://github.com/openhackai/OpenHack)** — The #1 Open Source Pentest Harness
+1. **[nextlevelbuilder /ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+2. **[google-gemini /demolab](https://github.com/google-gemini/demolab)** — Skills, prompts, and scripts used to build and reproduce Gemini model demos
+3. **[google /skills](https://github.com/google/skills)** — Agent Skills for Google products and technologies
+4. **[NVIDIA /NOCA](https://github.com/NVIDIA/NOCA)** — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+5. **[earendil-works /pi](https://github.com/earendil-works/pi)** — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+6. **[stablyai /orca](https://github.com/stablyai/orca)** — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+7. **[kalil0321 /reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+8. **[f /prompts.chat](https://github.com/f/prompts.chat)** — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+9. **[hacksider /Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)** — real time face swap and one-click video deepfake with only a single image
+10. **[alibaba /open-code-review](https://github.com/alibaba/open-code-review)** — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
 <!-- TRENDING-END -->
+
 
 
 
