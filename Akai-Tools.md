@@ -4,19 +4,20 @@
 > 🔄 Live trending GitHub repositories (refresh weekly or daily):
 
 <!-- TRENDING-START -->
-**Updated:** 2026-12-25 18:47 IST
+**Updated:** 2026-12-26 18:08 IST
 
-1. **[ccch1mneyyy /dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
-2. **[google-gemini /demolab](https://github.com/google-gemini/demolab)** — Skills, prompts, and scripts used to build and reproduce Gemini model demos
-3. **[alibaba /open-code-review](https://github.com/alibaba/open-code-review)** — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-4. **[mlflow /mlflow](https://github.com/mlflow/mlflow)** — The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
-5. **[nextlevelbuilder /ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-6. **[kalil0321 /reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-7. **[Gamer92000 /echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)** — Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
-8. **[ccch1mneyyy /dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)** — DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
-9. **[pydantic /monty](https://github.com/pydantic/monty)** — A secure Python sandbox, written in Rust, for code written by AI.
-10. **[armanlife /arman-vpn-client](https://github.com/armanlife/arman-vpn-client)** — Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
+1. **[Thysrael /Horizon](https://github.com/Thysrael/Horizon)** — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
+2. **[0x0funky /agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+3. **[nextlevelbuilder /ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+4. **[google /or-tools](https://github.com/google/or-tools)** — Google's Operations Research tools:
+5. **[kalil0321 /reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+6. **[anthropics /claude-code-action](https://github.com/anthropics/claude-code-action)** — No description provided
+7. **[thesysdev /openui](https://github.com/thesysdev/openui)** — The Open Standard for Generative UI
+8. **[alibaba /open-code-review](https://github.com/alibaba/open-code-review)** — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+9. **[google-gemini /demolab](https://github.com/google-gemini/demolab)** — Skills, prompts, and scripts used to build and reproduce Gemini model demos
+10. **[future-agi /future-agi](https://github.com/future-agi/future-agi)** — Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
 <!-- TRENDING-END -->
+
 
 
 
