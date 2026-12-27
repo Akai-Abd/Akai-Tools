@@ -4,19 +4,20 @@
 > 🔄 Live trending GitHub repositories (refresh weekly or daily):
 
 <!-- TRENDING-START -->
-**Updated:** 2026-12-26 18:08 IST
+**Updated:** 2026-12-27 18:20 IST
 
 1. **[Thysrael /Horizon](https://github.com/Thysrael/Horizon)** — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
 2. **[0x0funky /agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-3. **[nextlevelbuilder /ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-4. **[google /or-tools](https://github.com/google/or-tools)** — Google's Operations Research tools:
-5. **[kalil0321 /reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-6. **[anthropics /claude-code-action](https://github.com/anthropics/claude-code-action)** — No description provided
-7. **[thesysdev /openui](https://github.com/thesysdev/openui)** — The Open Standard for Generative UI
-8. **[alibaba /open-code-review](https://github.com/alibaba/open-code-review)** — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-9. **[google-gemini /demolab](https://github.com/google-gemini/demolab)** — Skills, prompts, and scripts used to build and reproduce Gemini model demos
-10. **[future-agi /future-agi](https://github.com/future-agi/future-agi)** — Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
+3. **[Panniantong /Agent-Reach](https://github.com/Panniantong/Agent-Reach)** — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+4. **[sergebulaev /linkedin-skills](https://github.com/sergebulaev/linkedin-skills)** — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+5. **[google /or-tools](https://github.com/google/or-tools)** — Google's Operations Research tools:
+6. **[opendatalab /MinerU](https://github.com/opendatalab/MinerU)** — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+7. **[google-gemini /demolab](https://github.com/google-gemini/demolab)** — Skills, prompts, and scripts used to build and reproduce Gemini model demos
+8. **[openai /whisper](https://github.com/openai/whisper)** — Robust Speech Recognition via Large-Scale Weak Supervision
+9. **[HeyPuter /everything](https://github.com/HeyPuter/everything)** — We're rebuilding and open-sourcing the world’s software from scratch.
+10. **[agegr /pi-web](https://github.com/agegr/pi-web)** — Web UI for the pi coding agent
 <!-- TRENDING-END -->
+
 
 
 
