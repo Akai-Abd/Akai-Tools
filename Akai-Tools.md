@@ -4,19 +4,20 @@
 > 🔄 Live trending GitHub repositories (refresh weekly or daily):
 
 <!-- TRENDING-START -->
-**Updated:** 2026-12-27 18:20 IST
+**Updated:** 2026-12-28 21:22 IST
 
-1. **[Thysrael /Horizon](https://github.com/Thysrael/Horizon)** — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
-2. **[0x0funky /agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-3. **[Panniantong /Agent-Reach](https://github.com/Panniantong/Agent-Reach)** — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-4. **[sergebulaev /linkedin-skills](https://github.com/sergebulaev/linkedin-skills)** — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
-5. **[google /or-tools](https://github.com/google/or-tools)** — Google's Operations Research tools:
-6. **[opendatalab /MinerU](https://github.com/opendatalab/MinerU)** — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
-7. **[google-gemini /demolab](https://github.com/google-gemini/demolab)** — Skills, prompts, and scripts used to build and reproduce Gemini model demos
-8. **[openai /whisper](https://github.com/openai/whisper)** — Robust Speech Recognition via Large-Scale Weak Supervision
-9. **[HeyPuter /everything](https://github.com/HeyPuter/everything)** — We're rebuilding and open-sourcing the world’s software from scratch.
-10. **[agegr /pi-web](https://github.com/agegr/pi-web)** — Web UI for the pi coding agent
+1. **[0x0funky /agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+2. **[Thysrael /Horizon](https://github.com/Thysrael/Horizon)** — 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
+3. **[thisnick /agent-wechat](https://github.com/thisnick/agent-wechat)** — Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
+4. **[BitterSecurity /Decepticon](https://github.com/BitterSecurity/Decepticon)** — Autonomous Hacking Agent for Red Team
+5. **[NVIDIA /warp](https://github.com/NVIDIA/warp)** — A Python framework for GPU-accelerated simulation, robotics, and machine learning.
+6. **[lusor-ai /lusor](https://github.com/lusor-ai/lusor)** — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
+7. **[google /or-tools](https://github.com/google/or-tools)** — Google's Operations Research tools:
+8. **[Panniantong /Agent-Reach](https://github.com/Panniantong/Agent-Reach)** — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+9. **[opendatalab /MinerU](https://github.com/opendatalab/MinerU)** — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+10. **[sergebulaev /linkedin-skills](https://github.com/sergebulaev/linkedin-skills)** — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
 <!-- TRENDING-END -->
+
 
 
 
